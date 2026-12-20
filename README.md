@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36619381/README.md)
 # 🛡️ Write-up — MicroBug — MS17-010 / EternalBlue
 
-Dec 18, 2026
+Dec 20, 2026
 
 ## Introducción
 
